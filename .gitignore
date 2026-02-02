@@ -1,0 +1,11 @@
+# executables
+*.exe
+*.out
+
+# object files
+*.o
+
+# editor / OS junk
+.vscode/
+.idea/
+.DS_Store

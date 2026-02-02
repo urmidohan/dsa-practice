@@ -1,0 +1,50 @@
+101|Clean Code|Programming|Robert C. Martin|0
+102|The Pragmatic Programmer|Programming|Andrew Hunt|1
+103|Introduction to Algorithms|Computer Science|Thomas H. Cormen|0
+104|Design Patterns|Software Engineering|Erich Gamma|1
+105|Operating System Concepts|Computer Science|Abraham Silberschatz|0
+106|Computer Networks|Networking|Andrew S. Tanenbaum|0
+107|Effective C++|Programming|Scott Meyers|1
+108|The Art of Computer Programming|Computer Science|Donald Knuth|0
+109|Linux Kernel Development|Operating Systems|Robert Love|0
+110|Clean Architecture|Software Engineering|Robert C. Martin|1
+111|You Dont Know JS|Web Development|Kyle Simpson|0
+112|Refactoring|Software Engineering|Martin Fowler|1
+113|Head First Design Patterns|Software Engineering|Eric Freeman|0
+114|Structure and Interpretation of Computer Programs|Computer Science|Harold Abelson|0
+115|Cracking the Coding Interview|Interview Prep|Gayle Laakmann McDowell|1
+116|Algorithms Unlocked|Computer Science|Thomas H. Cormen|0
+117|Code Complete|Programming|Steve McConnell|0
+118|The Mythical Man Month|Software Engineering|Frederick P Brooks|1
+119|Programming Pearls|Programming|Jon Bentley|0
+120|Introduction to Machine Learning|AI|Ethem Alpaydin|0
+121|Deep Learning|AI|Ian Goodfellow|1
+122|Artificial Intelligence A Modern Approach|AI|Stuart Russell|0
+123|Database System Concepts|Databases|Abraham Silberschatz|0
+124|SQL Performance Explained|Databases|Markus Winand|1
+125|Designing Data Intensive Applications|Distributed Systems|Martin Kleppmann|0
+126|Distributed Systems Concepts and Design|Distributed Systems|George Coulouris|0
+127|Modern Operating Systems|Operating Systems|Andrew S. Tanenbaum|1
+128|Computer Organization and Design|Computer Architecture|David Patterson|0
+129|Clean Coder|Programming|Robert C. Martin|0
+130|Effective Java|Programming|Joshua Bloch|1
+131|Java Concurrency in Practice|Programming|Brian Goetz|0
+132|Python Crash Course|Programming|Eric Matthes|0
+133|Fluent Python|Programming|Luciano Ramalho|1
+134|The C Programming Language|Programming|Brian Kernighan|0
+135|C Primer Plus|Programming|Stephen Prata|0
+136|Hands On Machine Learning|AI|Aurelien Geron|1
+137|Compilers Principles Techniques and Tools|Computer Science|Alfred Aho|0
+138|Introduction to the Theory of Computation|Computer Science|Michael Sipser|0
+139|Network Security Essentials|Security|William Stallings|1
+140|The Web Application Hackers Handbook|Security|Dafydd Stuttard|0
+141|Metasploit The Penetration Testers Guide|Security|David Kennedy|0
+142|Hacking The Art of Exploitation|Security|Jon Erickson|1
+143|Practical Malware Analysis|Security|Michael Sikorski|0
+144|The Tangled Web|Security|Michal Zalewski|0
+145|Web Security Testing Cookbook|Security|Paco Hope|1
+146|Game Programming Patterns|Game Development|Robert Nystrom|0
+147|Real Time Rendering|Graphics|Tomas Akenine-Moller|0
+148|Introduction to Cryptography|Security|Christof Paar|1
+149|Applied Cryptography|Security|Bruce Schneier|0
+150|Engineering a Compiler|Computer Science|Keith Cooper|0
